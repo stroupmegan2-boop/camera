@@ -1,0 +1,9 @@
+{
+  "name": "VisionHome Security",
+  "description": "A smart home security dashboard to monitor and manage your home cameras with AI-powered analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "bluetooth"
+  ]
+}
